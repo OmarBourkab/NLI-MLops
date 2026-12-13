@@ -1,8 +1,7 @@
 # AIN-3009: Machine Learning Operations (MLOps)
 ## Term Project: Development and Evaluation of a Machine Learning Lifecycle Management System using MLflow
 
-**Student Name:** Omar Bourkab  
-**Student ID:** 2285629  
+**Student Name:** Omar Bourkab   
 **Institution:** Bahçeşehir University, Artificial Intelligence Engineering Department  
 **Date:** June 8, 2026  
 
@@ -140,4 +139,3 @@ The following files and directories constitute the final submitted project packa
 *   `.github/workflows/ci.yml`: GitHub Actions pipeline for CI/CD.
 *   `static/index.html` & `static/style.css`: The Enterprise Web UI frontend.
 *   `report.md`: This comprehensive project report.
-*   `presentation.md` & `presentation.pptx`: Presentation slide materials.
