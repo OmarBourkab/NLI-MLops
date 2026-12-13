@@ -1,0 +1,29 @@
+artifact_path: file:///C:/Users/bourk/.gemini/antigravity/scratch/PRJ-OmarBourkab-2285629/mlruns/1/models/m-b0676fb7ee63489bb11ec602431edfca/artifacts
+flavors:
+  python_function:
+    env:
+      conda: conda.yaml
+      virtualenv: python_env.yaml
+    loader_module: mlflow.sklearn
+    model_path: model.pkl
+    predict_fn: predict
+    python_version: 3.9.13
+  sklearn:
+    code: null
+    pickled_model: model.pkl
+    serialization_format: cloudpickle
+    sklearn_version: 1.6.1
+is_signature_from_type_hint: false
+mlflow_version: 3.1.4
+model_id: m-b0676fb7ee63489bb11ec602431edfca
+model_size_bytes: 20733
+model_uuid: m-b0676fb7ee63489bb11ec602431edfca
+prompts: null
+run_id: f3a8799449c04d718b5bf54cb47d7a7e
+signature:
+  inputs: '[{"type": "string", "name": "premise", "required": true}, {"type": "string",
+    "name": "hypothesis", "required": true}]'
+  outputs: '[{"type": "tensor", "tensor-spec": {"dtype": "int64", "shape": [-1]}}]'
+  params: null
+type_hint_from_example: false
+utc_time_created: '2026-06-08 18:58:45.857749'

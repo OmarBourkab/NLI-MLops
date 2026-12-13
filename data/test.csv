@@ -1,0 +1,31 @@
+premise,hypothesis,label,domain
+"According to medical records, Chronic stress triggers the release of cortisol, which can lead to weight gain and high blood pressure. that was reported recently",Stress hormones can raise blood pressure and contribute to weight gain.,0,health
+"According to medical records, Regular physical exercise for 30 minutes a day strengthens the cardiovascular system and improves mental health. that was reported recently",Exercise is best done in the early morning hours.,2,health
+Doctors agree that Scientific consensus shows that vaccines are highly effective at preventing infectious diseases and saving lives.,Some vaccines require multiple booster doses for long-term efficacy.,2,health
+"Chronic stress triggers the release of cortisol, which can lead to weight gain and high blood pressure.",Stress hormones can raise blood pressure and contribute to weight gain.,0,health
+Doctors agree that Scientific consensus shows that vaccines are highly effective at preventing infectious diseases and saving lives.,Vaccines protect against infectious illnesses.,0,health
+Doctors agree that Getting 7 to 9 hours of sleep per night is essential for cognitive function and immune system health.,Most adults sleep less than 6 hours per night due to screen time.,2,health
+It is confirmed that Drinking at least 2 liters of water daily helps maintain kidney function and body hydration. based on observations,Hydration is key for proper kidney operation.,0,health
+Clinical data shows Smoking tobacco products causes severe damage to the lungs and significantly increases cancer risk. in the test groups,Smoking is harmful to lungs and elevates cancer risk.,0,health
+"According to medical records, Recent studies indicate that consuming high amounts of sugar daily increases the risk of type 2 diabetes. that was reported recently",Eating sugar prevents type 2 diabetes.,1,health
+It is confirmed that Scientific consensus shows that vaccines are highly effective at preventing infectious diseases and saving lives. based on observations,Some vaccines require multiple booster doses for long-term efficacy.,2,health
+Clinical data shows Vitamin D supplementation improves bone density and supports overall immune system regulation. in the test groups,Vitamin D weakens bones and impairs immune regulation.,1,health
+Clinical data shows Smoking tobacco products causes severe damage to the lungs and significantly increases cancer risk. in the test groups,Tobacco usage improves lung capacity and lowers cancer risk.,1,health
+It is confirmed that Regular physical exercise for 30 minutes a day strengthens the cardiovascular system and improves mental health. based on observations,Daily physical exercise weakens the heart.,1,health
+Vitamin D supplementation improves bone density and supports overall immune system regulation.,Vitamin D weakens bones and impairs immune regulation.,1,health
+"According to medical records, A clinical trial involving 500 patients showed that drug X reduces blood pressure by 10% on average. that was reported recently",Drug X can lower blood pressure.,0,health
+It is confirmed that Scientific consensus shows that vaccines are highly effective at preventing infectious diseases and saving lives. based on observations,Vaccines are completely ineffective and do not save lives.,1,health
+Smoking tobacco products causes severe damage to the lungs and significantly increases cancer risk.,Vaping is becoming more popular than traditional cigarette smoking.,2,health
+"Doctors agree that Chronic stress triggers the release of cortisol, which can lead to weight gain and high blood pressure.",Yoga is the most effective way to manage chronic stress.,2,health
+"Clinical data shows Chronic stress triggers the release of cortisol, which can lead to weight gain and high blood pressure. in the test groups",High stress levels decrease cortisol and prevent weight gain.,1,health
+"According to medical records, Drinking at least 2 liters of water daily helps maintain kidney function and body hydration. that was reported recently",Tap water is safer to drink than bottled spring water.,2,health
+It is confirmed that Getting 7 to 9 hours of sleep per night is essential for cognitive function and immune system health. based on observations,Most adults sleep less than 6 hours per night due to screen time.,2,health
+Clinical data shows A diet rich in green leafy vegetables and low in processed foods reduces the risk of heart disease. in the test groups,Vegetable diets are more expensive than fast food diets.,2,health
+"According to medical records, Smoking tobacco products causes severe damage to the lungs and significantly increases cancer risk. that was reported recently",Smoking is harmful to lungs and elevates cancer risk.,0,health
+Clinical data shows Vitamin D supplementation improves bone density and supports overall immune system regulation. in the test groups,Sunlight exposure is the best natural source of Vitamin D.,2,health
+Recent studies indicate that consuming high amounts of sugar daily increases the risk of type 2 diabetes.,Eating sugar prevents type 2 diabetes.,1,health
+"According to medical records, A diet rich in green leafy vegetables and low in processed foods reduces the risk of heart disease. that was reported recently",Vegetable diets are more expensive than fast food diets.,2,health
+"According to medical records, Drinking at least 2 liters of water daily helps maintain kidney function and body hydration. that was reported recently",Hydration is key for proper kidney operation.,0,health
+Clinical data shows A clinical trial involving 500 patients showed that drug X reduces blood pressure by 10% on average. in the test groups,Drug X is the most popular blood pressure medication in the world.,2,health
+"It is confirmed that Chronic stress triggers the release of cortisol, which can lead to weight gain and high blood pressure. based on observations",Stress hormones can raise blood pressure and contribute to weight gain.,0,health
+"It is confirmed that Chronic stress triggers the release of cortisol, which can lead to weight gain and high blood pressure. based on observations",Yoga is the most effective way to manage chronic stress.,2,health

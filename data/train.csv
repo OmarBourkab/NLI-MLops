@@ -1,0 +1,121 @@
+premise,hypothesis,label,domain
+Doctors agree that A diet rich in green leafy vegetables and low in processed foods reduces the risk of heart disease.,Vegetable diets are more expensive than fast food diets.,2,health
+Doctors agree that Recent studies indicate that consuming high amounts of sugar daily increases the risk of type 2 diabetes.,Sugar consumption is linked to a higher risk of type 2 diabetes.,0,health
+Doctors agree that Drinking at least 2 liters of water daily helps maintain kidney function and body hydration.,Tap water is safer to drink than bottled spring water.,2,health
+Doctors agree that Getting 7 to 9 hours of sleep per night is essential for cognitive function and immune system health.,Adequate sleep supports brain function and immune defense.,0,health
+"According to medical records, Getting 7 to 9 hours of sleep per night is essential for cognitive function and immune system health. that was reported recently",Adequate sleep supports brain function and immune defense.,0,health
+"According to medical records, Regular physical exercise for 30 minutes a day strengthens the cardiovascular system and improves mental health. that was reported recently",Exercise has positive effects on heart health and mental well-being.,0,health
+Clinical data shows A diet rich in green leafy vegetables and low in processed foods reduces the risk of heart disease. in the test groups,Eating green leafy vegetables lowers the chance of cardiovascular disease.,0,health
+"According to medical records, Vitamin D supplementation improves bone density and supports overall immune system regulation. that was reported recently",Vitamin D weakens bones and impairs immune regulation.,1,health
+Doctors agree that A diet rich in green leafy vegetables and low in processed foods reduces the risk of heart disease.,Leafy greens increase the likelihood of developing heart problems.,1,health
+It is confirmed that Getting 7 to 9 hours of sleep per night is essential for cognitive function and immune system health. based on observations,Sleep deprivation is beneficial for cognitive performance.,1,health
+Drinking at least 2 liters of water daily helps maintain kidney function and body hydration.,Dehydration promotes optimal kidney performance.,1,health
+It is confirmed that A clinical trial involving 500 patients showed that drug X reduces blood pressure by 10% on average. based on observations,Drug X is the most popular blood pressure medication in the world.,2,health
+"According to medical records, Regular physical exercise for 30 minutes a day strengthens the cardiovascular system and improves mental health. that was reported recently",Daily physical exercise weakens the heart.,1,health
+Clinical data shows A clinical trial involving 500 patients showed that drug X reduces blood pressure by 10% on average. in the test groups,Drug X increases blood pressure.,1,health
+Clinical data shows Recent studies indicate that consuming high amounts of sugar daily increases the risk of type 2 diabetes. in the test groups,Sugar consumption is linked to a higher risk of type 2 diabetes.,0,health
+"According to medical records, Scientific consensus shows that vaccines are highly effective at preventing infectious diseases and saving lives. that was reported recently",Some vaccines require multiple booster doses for long-term efficacy.,2,health
+"Clinical data shows Chronic stress triggers the release of cortisol, which can lead to weight gain and high blood pressure. in the test groups",Yoga is the most effective way to manage chronic stress.,2,health
+Clinical data shows A diet rich in green leafy vegetables and low in processed foods reduces the risk of heart disease. in the test groups,Leafy greens increase the likelihood of developing heart problems.,1,health
+Scientific consensus shows that vaccines are highly effective at preventing infectious diseases and saving lives.,Some vaccines require multiple booster doses for long-term efficacy.,2,health
+It is confirmed that Smoking tobacco products causes severe damage to the lungs and significantly increases cancer risk. based on observations,Vaping is becoming more popular than traditional cigarette smoking.,2,health
+Clinical data shows Recent studies indicate that consuming high amounts of sugar daily increases the risk of type 2 diabetes. in the test groups,Sugar is the primary cause of tooth decay in children.,2,health
+It is confirmed that Smoking tobacco products causes severe damage to the lungs and significantly increases cancer risk. based on observations,Tobacco usage improves lung capacity and lowers cancer risk.,1,health
+"According to medical records, Recent studies indicate that consuming high amounts of sugar daily increases the risk of type 2 diabetes. that was reported recently",Sugar is the primary cause of tooth decay in children.,2,health
+Doctors agree that Smoking tobacco products causes severe damage to the lungs and significantly increases cancer risk.,Tobacco usage improves lung capacity and lowers cancer risk.,1,health
+"According to medical records, Smoking tobacco products causes severe damage to the lungs and significantly increases cancer risk. that was reported recently",Vaping is becoming more popular than traditional cigarette smoking.,2,health
+Vitamin D supplementation improves bone density and supports overall immune system regulation.,Sunlight exposure is the best natural source of Vitamin D.,2,health
+Doctors agree that Drinking at least 2 liters of water daily helps maintain kidney function and body hydration.,Hydration is key for proper kidney operation.,0,health
+Doctors agree that Vitamin D supplementation improves bone density and supports overall immune system regulation.,Vitamin D weakens bones and impairs immune regulation.,1,health
+Scientific consensus shows that vaccines are highly effective at preventing infectious diseases and saving lives.,Vaccines protect against infectious illnesses.,0,health
+Regular physical exercise for 30 minutes a day strengthens the cardiovascular system and improves mental health.,Exercise has positive effects on heart health and mental well-being.,0,health
+It is confirmed that Recent studies indicate that consuming high amounts of sugar daily increases the risk of type 2 diabetes. based on observations,Eating sugar prevents type 2 diabetes.,1,health
+Recent studies indicate that consuming high amounts of sugar daily increases the risk of type 2 diabetes.,Sugar consumption is linked to a higher risk of type 2 diabetes.,0,health
+A diet rich in green leafy vegetables and low in processed foods reduces the risk of heart disease.,Leafy greens increase the likelihood of developing heart problems.,1,health
+"According to medical records, A clinical trial involving 500 patients showed that drug X reduces blood pressure by 10% on average. that was reported recently",Drug X is the most popular blood pressure medication in the world.,2,health
+It is confirmed that Regular physical exercise for 30 minutes a day strengthens the cardiovascular system and improves mental health. based on observations,Exercise is best done in the early morning hours.,2,health
+"According to medical records, Vitamin D supplementation improves bone density and supports overall immune system regulation. that was reported recently",Sunlight exposure is the best natural source of Vitamin D.,2,health
+"According to medical records, Scientific consensus shows that vaccines are highly effective at preventing infectious diseases and saving lives. that was reported recently",Vaccines are completely ineffective and do not save lives.,1,health
+It is confirmed that Recent studies indicate that consuming high amounts of sugar daily increases the risk of type 2 diabetes. based on observations,Sugar is the primary cause of tooth decay in children.,2,health
+Clinical data shows A clinical trial involving 500 patients showed that drug X reduces blood pressure by 10% on average. in the test groups,Drug X can lower blood pressure.,0,health
+It is confirmed that Regular physical exercise for 30 minutes a day strengthens the cardiovascular system and improves mental health. based on observations,Exercise has positive effects on heart health and mental well-being.,0,health
+It is confirmed that Vitamin D supplementation improves bone density and supports overall immune system regulation. based on observations,Vitamin D weakens bones and impairs immune regulation.,1,health
+Getting 7 to 9 hours of sleep per night is essential for cognitive function and immune system health.,Most adults sleep less than 6 hours per night due to screen time.,2,health
+"According to medical records, Getting 7 to 9 hours of sleep per night is essential for cognitive function and immune system health. that was reported recently",Most adults sleep less than 6 hours per night due to screen time.,2,health
+"According to medical records, Recent studies indicate that consuming high amounts of sugar daily increases the risk of type 2 diabetes. that was reported recently",Sugar consumption is linked to a higher risk of type 2 diabetes.,0,health
+A clinical trial involving 500 patients showed that drug X reduces blood pressure by 10% on average.,Drug X is the most popular blood pressure medication in the world.,2,health
+"According to medical records, Getting 7 to 9 hours of sleep per night is essential for cognitive function and immune system health. that was reported recently",Sleep deprivation is beneficial for cognitive performance.,1,health
+Doctors agree that Smoking tobacco products causes severe damage to the lungs and significantly increases cancer risk.,Vaping is becoming more popular than traditional cigarette smoking.,2,health
+It is confirmed that Vitamin D supplementation improves bone density and supports overall immune system regulation. based on observations,Vitamin D supports bone strength and immunity.,0,health
+Getting 7 to 9 hours of sleep per night is essential for cognitive function and immune system health.,Adequate sleep supports brain function and immune defense.,0,health
+Clinical data shows Drinking at least 2 liters of water daily helps maintain kidney function and body hydration. in the test groups,Hydration is key for proper kidney operation.,0,health
+"According to medical records, Chronic stress triggers the release of cortisol, which can lead to weight gain and high blood pressure. that was reported recently",High stress levels decrease cortisol and prevent weight gain.,1,health
+Drinking at least 2 liters of water daily helps maintain kidney function and body hydration.,Hydration is key for proper kidney operation.,0,health
+"According to medical records, A diet rich in green leafy vegetables and low in processed foods reduces the risk of heart disease. that was reported recently",Leafy greens increase the likelihood of developing heart problems.,1,health
+A clinical trial involving 500 patients showed that drug X reduces blood pressure by 10% on average.,Drug X can lower blood pressure.,0,health
+It is confirmed that Smoking tobacco products causes severe damage to the lungs and significantly increases cancer risk. based on observations,Smoking is harmful to lungs and elevates cancer risk.,0,health
+It is confirmed that A diet rich in green leafy vegetables and low in processed foods reduces the risk of heart disease. based on observations,Leafy greens increase the likelihood of developing heart problems.,1,health
+Doctors agree that Recent studies indicate that consuming high amounts of sugar daily increases the risk of type 2 diabetes.,Sugar is the primary cause of tooth decay in children.,2,health
+Regular physical exercise for 30 minutes a day strengthens the cardiovascular system and improves mental health.,Exercise is best done in the early morning hours.,2,health
+Clinical data shows Regular physical exercise for 30 minutes a day strengthens the cardiovascular system and improves mental health. in the test groups,Exercise is best done in the early morning hours.,2,health
+A diet rich in green leafy vegetables and low in processed foods reduces the risk of heart disease.,Eating green leafy vegetables lowers the chance of cardiovascular disease.,0,health
+Doctors agree that Smoking tobacco products causes severe damage to the lungs and significantly increases cancer risk.,Smoking is harmful to lungs and elevates cancer risk.,0,health
+Clinical data shows Recent studies indicate that consuming high amounts of sugar daily increases the risk of type 2 diabetes. in the test groups,Eating sugar prevents type 2 diabetes.,1,health
+Recent studies indicate that consuming high amounts of sugar daily increases the risk of type 2 diabetes.,Sugar is the primary cause of tooth decay in children.,2,health
+Doctors agree that Recent studies indicate that consuming high amounts of sugar daily increases the risk of type 2 diabetes.,Eating sugar prevents type 2 diabetes.,1,health
+"Clinical data shows Chronic stress triggers the release of cortisol, which can lead to weight gain and high blood pressure. in the test groups",Stress hormones can raise blood pressure and contribute to weight gain.,0,health
+Clinical data shows Regular physical exercise for 30 minutes a day strengthens the cardiovascular system and improves mental health. in the test groups,Daily physical exercise weakens the heart.,1,health
+"Chronic stress triggers the release of cortisol, which can lead to weight gain and high blood pressure.",High stress levels decrease cortisol and prevent weight gain.,1,health
+It is confirmed that Drinking at least 2 liters of water daily helps maintain kidney function and body hydration. based on observations,Tap water is safer to drink than bottled spring water.,2,health
+It is confirmed that Scientific consensus shows that vaccines are highly effective at preventing infectious diseases and saving lives. based on observations,Vaccines protect against infectious illnesses.,0,health
+"It is confirmed that Chronic stress triggers the release of cortisol, which can lead to weight gain and high blood pressure. based on observations",High stress levels decrease cortisol and prevent weight gain.,1,health
+Doctors agree that Drinking at least 2 liters of water daily helps maintain kidney function and body hydration.,Dehydration promotes optimal kidney performance.,1,health
+Doctors agree that Regular physical exercise for 30 minutes a day strengthens the cardiovascular system and improves mental health.,Exercise has positive effects on heart health and mental well-being.,0,health
+Doctors agree that Vitamin D supplementation improves bone density and supports overall immune system regulation.,Vitamin D supports bone strength and immunity.,0,health
+"According to medical records, Chronic stress triggers the release of cortisol, which can lead to weight gain and high blood pressure. that was reported recently",Yoga is the most effective way to manage chronic stress.,2,health
+It is confirmed that A diet rich in green leafy vegetables and low in processed foods reduces the risk of heart disease. based on observations,Eating green leafy vegetables lowers the chance of cardiovascular disease.,0,health
+Clinical data shows Getting 7 to 9 hours of sleep per night is essential for cognitive function and immune system health. in the test groups,Sleep deprivation is beneficial for cognitive performance.,1,health
+Doctors agree that Vitamin D supplementation improves bone density and supports overall immune system regulation.,Sunlight exposure is the best natural source of Vitamin D.,2,health
+Doctors agree that Scientific consensus shows that vaccines are highly effective at preventing infectious diseases and saving lives.,Vaccines are completely ineffective and do not save lives.,1,health
+A clinical trial involving 500 patients showed that drug X reduces blood pressure by 10% on average.,Drug X increases blood pressure.,1,health
+"Doctors agree that Chronic stress triggers the release of cortisol, which can lead to weight gain and high blood pressure.",Stress hormones can raise blood pressure and contribute to weight gain.,0,health
+"According to medical records, Drinking at least 2 liters of water daily helps maintain kidney function and body hydration. that was reported recently",Dehydration promotes optimal kidney performance.,1,health
+Clinical data shows Scientific consensus shows that vaccines are highly effective at preventing infectious diseases and saving lives. in the test groups,Vaccines protect against infectious illnesses.,0,health
+Regular physical exercise for 30 minutes a day strengthens the cardiovascular system and improves mental health.,Daily physical exercise weakens the heart.,1,health
+Getting 7 to 9 hours of sleep per night is essential for cognitive function and immune system health.,Sleep deprivation is beneficial for cognitive performance.,1,health
+It is confirmed that Getting 7 to 9 hours of sleep per night is essential for cognitive function and immune system health. based on observations,Adequate sleep supports brain function and immune defense.,0,health
+Clinical data shows Regular physical exercise for 30 minutes a day strengthens the cardiovascular system and improves mental health. in the test groups,Exercise has positive effects on heart health and mental well-being.,0,health
+Clinical data shows Drinking at least 2 liters of water daily helps maintain kidney function and body hydration. in the test groups,Dehydration promotes optimal kidney performance.,1,health
+It is confirmed that A clinical trial involving 500 patients showed that drug X reduces blood pressure by 10% on average. based on observations,Drug X increases blood pressure.,1,health
+Doctors agree that Regular physical exercise for 30 minutes a day strengthens the cardiovascular system and improves mental health.,Exercise is best done in the early morning hours.,2,health
+A diet rich in green leafy vegetables and low in processed foods reduces the risk of heart disease.,Vegetable diets are more expensive than fast food diets.,2,health
+"Doctors agree that Chronic stress triggers the release of cortisol, which can lead to weight gain and high blood pressure.",High stress levels decrease cortisol and prevent weight gain.,1,health
+Smoking tobacco products causes severe damage to the lungs and significantly increases cancer risk.,Smoking is harmful to lungs and elevates cancer risk.,0,health
+Doctors agree that Getting 7 to 9 hours of sleep per night is essential for cognitive function and immune system health.,Sleep deprivation is beneficial for cognitive performance.,1,health
+Clinical data shows Smoking tobacco products causes severe damage to the lungs and significantly increases cancer risk. in the test groups,Vaping is becoming more popular than traditional cigarette smoking.,2,health
+Vitamin D supplementation improves bone density and supports overall immune system regulation.,Vitamin D supports bone strength and immunity.,0,health
+Clinical data shows Getting 7 to 9 hours of sleep per night is essential for cognitive function and immune system health. in the test groups,Most adults sleep less than 6 hours per night due to screen time.,2,health
+Doctors agree that A clinical trial involving 500 patients showed that drug X reduces blood pressure by 10% on average.,Drug X increases blood pressure.,1,health
+Doctors agree that A clinical trial involving 500 patients showed that drug X reduces blood pressure by 10% on average.,Drug X is the most popular blood pressure medication in the world.,2,health
+Clinical data shows Drinking at least 2 liters of water daily helps maintain kidney function and body hydration. in the test groups,Tap water is safer to drink than bottled spring water.,2,health
+Smoking tobacco products causes severe damage to the lungs and significantly increases cancer risk.,Tobacco usage improves lung capacity and lowers cancer risk.,1,health
+Doctors agree that A clinical trial involving 500 patients showed that drug X reduces blood pressure by 10% on average.,Drug X can lower blood pressure.,0,health
+It is confirmed that Recent studies indicate that consuming high amounts of sugar daily increases the risk of type 2 diabetes. based on observations,Sugar consumption is linked to a higher risk of type 2 diabetes.,0,health
+Doctors agree that Regular physical exercise for 30 minutes a day strengthens the cardiovascular system and improves mental health.,Daily physical exercise weakens the heart.,1,health
+It is confirmed that A diet rich in green leafy vegetables and low in processed foods reduces the risk of heart disease. based on observations,Vegetable diets are more expensive than fast food diets.,2,health
+"According to medical records, Vitamin D supplementation improves bone density and supports overall immune system regulation. that was reported recently",Vitamin D supports bone strength and immunity.,0,health
+"According to medical records, A clinical trial involving 500 patients showed that drug X reduces blood pressure by 10% on average. that was reported recently",Drug X increases blood pressure.,1,health
+It is confirmed that Drinking at least 2 liters of water daily helps maintain kidney function and body hydration. based on observations,Dehydration promotes optimal kidney performance.,1,health
+"Chronic stress triggers the release of cortisol, which can lead to weight gain and high blood pressure.",Yoga is the most effective way to manage chronic stress.,2,health
+It is confirmed that A clinical trial involving 500 patients showed that drug X reduces blood pressure by 10% on average. based on observations,Drug X can lower blood pressure.,0,health
+Doctors agree that A diet rich in green leafy vegetables and low in processed foods reduces the risk of heart disease.,Eating green leafy vegetables lowers the chance of cardiovascular disease.,0,health
+Clinical data shows Scientific consensus shows that vaccines are highly effective at preventing infectious diseases and saving lives. in the test groups,Vaccines are completely ineffective and do not save lives.,1,health
+"According to medical records, Smoking tobacco products causes severe damage to the lungs and significantly increases cancer risk. that was reported recently",Tobacco usage improves lung capacity and lowers cancer risk.,1,health
+Scientific consensus shows that vaccines are highly effective at preventing infectious diseases and saving lives.,Vaccines are completely ineffective and do not save lives.,1,health
+Drinking at least 2 liters of water daily helps maintain kidney function and body hydration.,Tap water is safer to drink than bottled spring water.,2,health
+"According to medical records, Scientific consensus shows that vaccines are highly effective at preventing infectious diseases and saving lives. that was reported recently",Vaccines protect against infectious illnesses.,0,health
+Clinical data shows Vitamin D supplementation improves bone density and supports overall immune system regulation. in the test groups,Vitamin D supports bone strength and immunity.,0,health
+"According to medical records, A diet rich in green leafy vegetables and low in processed foods reduces the risk of heart disease. that was reported recently",Eating green leafy vegetables lowers the chance of cardiovascular disease.,0,health
+It is confirmed that Vitamin D supplementation improves bone density and supports overall immune system regulation. based on observations,Sunlight exposure is the best natural source of Vitamin D.,2,health
+Clinical data shows Getting 7 to 9 hours of sleep per night is essential for cognitive function and immune system health. in the test groups,Adequate sleep supports brain function and immune defense.,0,health
+Clinical data shows Scientific consensus shows that vaccines are highly effective at preventing infectious diseases and saving lives. in the test groups,Some vaccines require multiple booster doses for long-term efficacy.,2,health

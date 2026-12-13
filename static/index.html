@@ -1,0 +1,185 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Veritas AI - NLI Claim Verification MVP</title>
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <div class="product-badge">Veritas AI • Enterprise MVP v1.0</div>
+            <h1>Automated Claim Integrity Tool</h1>
+            <p>Empower your sales and compliance teams to verify assertions against source documents in real-time. Instantly flag unsubstantiated or contradictory statements.</p>
+        </header>
+
+        <!-- Domain Notice Banner -->
+        <div class="domain-notice">
+            <span>ℹ️</span>
+            <span>
+                <strong>System Notice:</strong> This MVP release is optimized and calibrated specifically for the <strong>Health & Medicine</strong> and <strong>Cryptocurrency & Finance</strong> domains. Inputs outside these domains may lead to degraded prediction confidence.
+            </span>
+        </div>
+
+        <div class="grid">
+            <div class="card">
+                <div class="card-title">Run Claim Verification</div>
+                <form id="nli-form">
+                    <div class="form-group">
+                        <label for="premise">Premise (Verified Statement / Knowledge Base Source)</label>
+                        <textarea id="premise" placeholder="Enter source text or verified company fact sheet data..." required></textarea>
+                    </div>
+                    <div class="form-group">
+                        <label for="hypothesis">Hypothesis (Sales Pitch / Customer Claim to Verify)</label>
+                        <textarea id="hypothesis" placeholder="Enter the pitch assertion or claim to cross-reference..." required></textarea>
+                    </div>
+                    <button type="submit" class="btn" id="submit-btn">Verify Integrity</button>
+                </form>
+            </div>
+
+            <div class="card">
+                <div class="card-title">Preloaded Sales Scenarios</div>
+                <div class="presets">
+                    <button class="preset-btn" onclick="loadPreset(0)">
+                        <span class="preset-label">Health Scenario 1 (Verified / True)</span>
+                        <span class="preset-desc">A clinical trial showed drug X reduces blood pressure...</span>
+                    </button>
+
+                    <button class="preset-btn" onclick="loadPreset(1)">
+                        <span class="preset-label">Health Scenario 2 (Refuted / Fake)</span>
+                        <span class="preset-desc">Recent studies indicate sugar increases type 2 diabetes risk...</span>
+                    </button>
+
+                    <button class="preset-btn" onclick="loadPreset(2)">
+                        <span class="preset-label">Health Scenario 3 (Unverified / Unknown)</span>
+                        <span class="preset-desc">Regular physical exercise strengthens the cardiovascular system...</span>
+                    </button>
+
+                    <button class="preset-btn" onclick="loadPreset(3)">
+                        <span class="preset-label">Crypto Scenario 1 (Verified / True)</span>
+                        <span class="preset-desc">Bitcoin price fell by 15% after regulations...</span>
+                    </button>
+
+                    <button class="preset-btn" onclick="loadPreset(4)">
+                        <span class="preset-label">Crypto Scenario 2 (Refuted / Fake)</span>
+                        <span class="preset-desc">A new smart contract vulnerability in Protocol Y led to a loss...</span>
+                    </button>
+
+                    <button class="preset-btn" onclick="loadPreset(5)">
+                        <span class="preset-label">Crypto Scenario 3 (Unverified / Unknown)</span>
+                        <span class="preset-desc">Staking rewards for Ethereum have increased to 5%...</span>
+                    </button>
+                </div>
+            </div>
+        </div>
+
+        <div class="card">
+            <div class="card-title">Verification Outcome</div>
+            <div class="result-container" id="result-box">
+                <div class="placeholder-text" id="placeholder">
+                    Select a scenario or enter custom texts to perform real-time NLI classification.
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <footer>
+        Veritas AI Corporation • Internal Sales Compliance Dashboard • Powered by MLflow Model Registry
+    </footer>
+
+    <script>
+        const PRESETS = [
+            {
+                premise: "A clinical trial involving 500 patients showed that drug X reduces blood pressure by 10% on average.",
+                hypothesis: "Drug X can lower blood pressure."
+            },
+            {
+                premise: "Recent studies indicate that consuming high amounts of sugar daily increases the risk of type 2 diabetes.",
+                hypothesis: "Eating sugar prevents type 2 diabetes."
+            },
+            {
+                premise: "Regular physical exercise for 30 minutes a day strengthens the cardiovascular system and improves mental health.",
+                hypothesis: "Exercise is best done in the early morning hours."
+            },
+            {
+                premise: "Bitcoin price fell by 15% after the central bank announced strict regulations on digital asset transactions.",
+                hypothesis: "Government regulations led to a drop in Bitcoin's value."
+            },
+            {
+                premise: "A new smart contract vulnerability in Protocol Y led to a loss of $10 million in user funds.",
+                hypothesis: "Protocol Y is completely secure and lost no funds."
+            },
+            {
+                premise: "Staking rewards for Ethereum have increased to 5% APR due to high transaction volume on the network.",
+                hypothesis: "Solana staking rewards are higher than Ethereum's."
+            }
+        ];
+
+        function loadPreset(idx) {
+            document.getElementById('premise').value = PRESETS[idx].premise;
+            document.getElementById('hypothesis').value = PRESETS[idx].hypothesis;
+            analyze();
+        }
+
+        document.getElementById('nli-form').addEventListener('submit', function(e) {
+            e.preventDefault();
+            analyze();
+        });
+
+        function analyze() {
+            const premise = document.getElementById('premise').value;
+            const hypothesis = document.getElementById('hypothesis').value;
+            const resultBox = document.getElementById('result-box');
+            
+            resultBox.innerHTML = '<div class="spinner"></div>';
+            
+            fetch('/predict', {
+                method: 'POST',
+                headers: {
+                    'Content-Type': 'application/json'
+                },
+                body: JSON.stringify({ premise, hypothesis })
+            })
+            .then(res => {
+                if (!res.ok) throw new Error('Prediction request failed.');
+                return res.json();
+            })
+            .then(data => {
+                let glowColor = data.color;
+                if (data.label_index === 0) glowColor = 'var(--emerald-glow)';
+                else if (data.label_index === 1) glowColor = 'var(--rose-glow)';
+                else glowColor = 'rgba(107, 114, 128, 0.3)';
+
+                resultBox.innerHTML = `
+                    <div class="result-active">
+                        <span class="badge" style="background-color: ${data.color}; box-shadow: 0 0 15px ${glowColor};">
+                            ${data.badge_text}
+                        </span>
+                        <div class="result-explanation">
+                            <strong>Logic Classification:</strong> <span style="color: ${data.color};">${data.label}</span><br>
+                            <span style="font-size: 0.8rem; color: var(--text-secondary); display: block; margin-top: 0.75rem; border-top: 1px solid rgba(255,255,255,0.05); padding-top: 0.5rem;">
+                                Query ran using Production-state model served from MLflow Registry.
+                            </span>
+                        </div>
+                    </div>
+                `;
+            })
+            .catch(err => {
+                resultBox.innerHTML = `
+                    <div class="result-active">
+                        <span class="badge" style="background-color: var(--rose-500); box-shadow: 0 0 15px var(--rose-glow);">System Error</span>
+                        <div class="result-explanation" style="border-color: rgba(239, 68, 68, 0.3);">
+                            ${err.message}<br>
+                            <span style="font-size: 0.8rem; color: #b91c1c; display: block; margin-top: 0.35rem;">
+                                Ensure your FastAPI server is running and the model has been registered using the .venv python (python train.py & python register_model.py).
+                            </span>
+                        </div>
+                    </div>
+                `;
+            });
+        }
+    </script>
+</body>
+</html>
